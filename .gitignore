@@ -1,0 +1,18 @@
+# Java compiled files
+*.class
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Build output
+bin/
+target/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
